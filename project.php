@@ -83,7 +83,7 @@ require_once __DIR__ . '/includes/header.php';
             <h3>Project Coordinates</h3>
             <p><strong>Latitude:</strong> <?php echo escapeOutput($project['latitude']); ?></p>
             <p><strong>Longitude:</strong> <?php echo escapeOutput($project['longitude']); ?></p>
-            <p>This location is used  the map marker, weather request and air quality request.</p>
+            <p>This location is used for the map marker, weather request and air quality request.</p>
         </article>
     </section>
 

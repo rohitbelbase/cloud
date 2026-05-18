@@ -31,7 +31,7 @@ function getApiJson($url)
 }
 
 if (OPENWEATHER_API_KEY === 'ADD_YOUR_API_KEY_HERE' || OPENWEATHER_API_KEY === '') {
-    sendForecastResponse(500, array('success' => false, 'message' => 'The forecast service is not configured yet. Add an OpenWeather API key in config/config.php.'));
+    sendForecastResponse(500, array('success' => false, 'message' => 'The forecast service is not configured yet. Add an OpenWeather API key in the local .env file.'));
 }
 
 $latitude = filter_input(INPUT_GET, 'lat', FILTER_VALIDATE_FLOAT);

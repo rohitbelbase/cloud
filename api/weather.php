@@ -12,7 +12,7 @@ function sendWeatherResponse($statusCode, $data)
 }
 
 if (OPENWEATHER_API_KEY === 'ADD_YOUR_API_KEY_HERE' || OPENWEATHER_API_KEY === '') {
-    sendWeatherResponse(500, array('success' => false, 'message' => 'The weather service is not configured yet. Add an OpenWeather API key in config/config.php.'));
+    sendWeatherResponse(500, array('success' => false, 'message' => 'The weather service is not configured yet. Add an OpenWeather API key in the local .env file.'));
 }
 
 $latitude = filter_input(INPUT_GET, 'lat', FILTER_VALIDATE_FLOAT);
