@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "uksouth"
+    },
+    "vmName": {
+      "value": "kv6012-construction-vm"
+    },
+    "adminUsername": {
+      "value": "azurestudentadmin"
+    },
+    "adminPassword": {
+      "value": "ChangeThisPassword123!"
+    },
+    "vmSize": {
+      "value": "Standard_B2s"
+    },
+    "virtualNetworkName": {
+      "value": "kv6012-vnet"
+    },
+    "subnetName": {
+      "value": "web-subnet"
+    },
+    "publicIpName": {
+      "value": "kv6012-public-ip"
+    },
+    "networkSecurityGroupName": {
+      "value": "kv6012-web-nsg"
+    },
+    "allowedRdpSourceIp": {
+      "value": "YOUR_PUBLIC_IP_ADDRESS"
+    }
+  }
+}

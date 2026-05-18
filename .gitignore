@@ -1,0 +1,12 @@
+# Local secrets
+.env
+
+# Local server logs
+php-server-*.log
+
+# Editor backup history
+.history/
+
+# OS/editor files
+Thumbs.db
+.DS_Store
